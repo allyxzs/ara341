@@ -1,0 +1,2 @@
+# Linguagem principal do repositório: Common Lisp.
+*.lisp linguist-detectable=true linguist-language=Common Lisp
