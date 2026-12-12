@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <rect width="360" height="360" rx="48" fill="#0d1117"/>
+  <rect x="10" y="10" width="340" height="340" rx="42" fill="none" stroke="#58a6ff" stroke-width="3"/>
+  <text x="180" y="150" fill="#58a6ff" font-family="serif" font-size="130" text-anchor="middle">λ</text>
+  <line x1="86" y1="238" x2="128" y2="238" stroke="#58a6ff" stroke-width="3"/>
+  <path d="M128 238 l-12 -6 v12 z" fill="#58a6ff"/>
+  <line x1="196" y1="238" x2="238" y2="238" stroke="#58a6ff" stroke-width="3"/>
+  <path d="M238 238 l-12 -6 v12 z" fill="#58a6ff"/>
+  <circle cx="62" cy="238" r="24" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <text x="62" y="246" fill="#e6edf3" font-family="monospace" font-size="17" text-anchor="middle">q0</text>
+  <circle cx="172" cy="238" r="24" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <text x="172" y="246" fill="#e6edf3" font-family="monospace" font-size="17" text-anchor="middle">q1</text>
+  <circle cx="282" cy="238" r="24" fill="#161b22" stroke="#3fb950" stroke-width="3"/>
+  <circle cx="282" cy="238" r="18" fill="none" stroke="#3fb950" stroke-width="2"/>
+  <text x="282" y="246" fill="#e6edf3" font-family="monospace" font-size="17" text-anchor="middle">q2</text>
+  <text x="180" y="322" fill="#e6edf3" font-family="monospace" font-size="34" font-weight="bold" text-anchor="middle">ARA 341</text>
+</svg>
