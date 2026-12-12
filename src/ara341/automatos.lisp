@@ -29,7 +29,7 @@
 
 (defun criar-dfa (estados alfabeto transicoes inicial finais)
   "Cria um DFA. TRANSICOES é uma lista de triplas (de símbolo para), com
-SÍMBOLO sendo um caractere, por exemplo (\"q0\" #\a \"q1\")."
+SÍMBOLO sendo um caractere, por exemplo (\"q0\" #\\a \"q1\")."
   (let ((tabela (make-hash-table :test #'equal)))
     (dolist (tripla transicoes)
       (destructuring-bind (de simbolo para) tripla
@@ -308,7 +308,7 @@ Pressupõe o mesmo alfabeto nos dois DFAs."
                  (dolist (simbolo (dfa-alfabeto a))
                    (visitar (cons (dfa-transicao a estado-a simbolo)
                                   (dfa-transicao b estado-b simbolo))
-                            (concatenate 'string palavra (string simbolo)))))))
+                            (concatenate 'string palavra (string simbolo))))))
       (values t nil))))
 
 ;;; ------------------------------------------------------------------
