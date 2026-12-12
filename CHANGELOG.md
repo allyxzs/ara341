@@ -18,7 +18,7 @@ Todas as mudanças importantes do ARA 341 são registradas aqui.
   passos: incremento binário, reconhecedor de palíndromos, busy beavers
   BB(2) e BB(3) (campeãs em uns e em passos) e a demonstração diagonal
   do problema da parada.
-- Cálculo lambda sem tipos: parser com `λ` ou `\\`, alfa-conversão,
+- Cálculo lambda sem tipos: parser com `λ` ou `\`, alfa-conversão,
   substituição sem captura, redução beta em ordem normal, numerais de
   Church (soma e multiplicação) e fatorial recursivo via combinador Y.
 - Hierarquia de Chomsky ligando os módulos, com classificação de exemplos.
