@@ -1,2 +1,4 @@
 # Linguagem principal do repositório: Common Lisp.
-*.lisp linguist-detectable=true linguist-language=Common Lisp
+# Sem linguist-language: o valor com espaço quebra a detecção;
+# a extensão .lisp já mapeia para Common Lisp no Linguist.
+*.lisp linguist-detectable=true
