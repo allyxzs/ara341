@@ -315,7 +315,7 @@ de `(a|b)*abb` com 4 estados, CYK aceitando `aaabbb` e rejeitando `aaabb`,
 BB(2) com 6 passos e 4 uns, BB(3) com 6 uns e a lenta com 21 passos,
 `fatorial 4 = 24` via Y, substituição sem captura, o contrato do JSON e a
 comparação byte a byte de `assets/grafico.svg` com o gerador (o CI regenera o
-aquivo e confere com `git diff --exit-code`).
+arquivo e confere com `git diff --exit-code`).
 
 ## Licença e créditos
 
