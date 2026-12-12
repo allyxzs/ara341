@@ -1,0 +1,11 @@
+#!/bin/sh
+# Lançador do ARA 341 — Teoria da Computação em Common Lisp.
+# Usa o SBCL apontado pela variável SBCL, ou "sbcl" do PATH.
+SBCL_BIN="${SBCL:-sbcl}"
+if ! command -v "$SBCL_BIN" >/dev/null 2>&1; then
+  echo "Erro: SBCL não encontrado (procurei por \"$SBCL_BIN\")." >&2
+  echo "Instale o SBCL (ex.: sudo apt install sbcl) ou aponte a variável SBCL para ele." >&2
+  exit 1
+fi
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec "$SBCL_BIN" --script "$DIR/src/main.lisp" "$@"
