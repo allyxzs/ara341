@@ -1,0 +1,9 @@
+# Arquivos compilados do Common Lisp
+*.fasl
+build/
+
+# Python (ferramenta de imagens)
+__pycache__/
+
+# Sistema
+.DS_Store
