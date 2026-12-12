@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar o SBCL
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y sbcl
+
+      - name: Rodar os testes
+        run: |
+          chmod +x bin/ara341
+          make test
+
+      - name: Compilar os módulos
+        run: make build
+
+      - name: Conferir versão e demonstração
+        run: |
+          ./bin/ara341 --version
+          ./bin/ara341 demo
+
+      - name: Regenerar o gráfico e conferir
+        run: |
+          sbcl --script tools/gerar_svg.lisp
+          git diff --exit-code assets/grafico.svg
